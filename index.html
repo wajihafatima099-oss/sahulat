@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="index.html" class="logo">
+    <img src="images/logo.webp" alt="SahulatPak Logo" class="logo-img">
+  </a>
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">☰</label>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="providers.html">Providers</a></li>
+      <li><a href="bookings.html">My Bookings</a></li>
+    </ul>
+  </nav>
+  <a href="index.html" class="lang-btn">اردو / EN</a>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>One App For Everyday Services</h1>
+  <p>Book trusted home services, healthcare, pay bills, and learn — all in one place.</p>
+  <form class="search-box" action="providers.html">
+    <span class="search-icon">🔍</span>
+    <input type="search" placeholder="Search for plumber, doctor, electricity bill, tutor..." required>
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="section">
+  <h2>Browse Categories</h2>
+  <ul class="grid4">
+    <li class="cat"><a href="providers.html">
+      <div class="icon" style="background:#D9F0DC">🔧</div>
+      <h3>Home Services</h3><p>Plumbing • Cleaning • Electrician</p></a></li>
+    <li class="cat"><a href="providers.html">
+      <div class="icon" style="background:#D6E9F8">❤️</div>
+      <h3>Health</h3><p>Doctors • Labs • Pharmacy</p></a></li>
+    <li class="cat"><a href="providers.html">
+      <div class="icon" style="background:#D9F0DC">🧾</div>
+      <h3>Bills & Top-ups</h3><p>Electricity • Mobile • Internet</p></a></li>
+    <li class="cat"><a href="providers.html">
+      <div class="icon" style="background:#D6E9F8">🎓</div>
+      <h3>Education</h3><p>Tutors • Courses • Exam Prep</p></a></li>
+  </ul>
+</section>
+
+<!-- PROVIDERS -->
+
+<section class="section" id="providers">
+  <div class="sec-head"><h2>Top Providers</h2><a href="providers.html">See all</a></div>
+  <div class="filters">
+    <input type="radio" name="filter" id="f-all" checked><label for="f-all">All</label>
+    <input type="radio" name="filter" id="f-home"><label for="f-home">Home Services</label>
+    <input type="radio" name="filter" id="f-health"><label for="f-health">Health</label>
+    <input type="radio" name="filter" id="f-edu"><label for="f-edu">Education</label>
+  </div>
+
+  <ul class="providers">
+    <li class="card home">
+      <img src="images/ayesha.jpg" alt="Ayesha Khan" class="avatar">
+      <h3>Ayesha Khan</h3><span class="badge">✓ Verified</span><br><small>Plumber • Home Services</small>
+      <div class="stars">★★★★★ 4.8 (124 reviews)</div>
+      <div class="area">📍 Gulshan-e-Iqbal, PECHS</div>
+      <div class="price-row"><span class="price">PKR 1,200 / hr</span><a href="#profile-1" class="btn">View Profile</a></div>
+    </li>
+
+    <li class="card health">
+      <img src="images/bilal.webp" alt="Dr. Bilal Ahmed" class="avatar">
+      <h3>Dr. Bilal Ahmed</h3><span class="badge">✓ Verified</span><br><small>General Physician • Health</small>
+      <div class="stars">★★★★★ 4.9 (320 reviews)</div>
+      <div class="area">📍 Clifton, PECHS</div>
+      <div class="price-row"><span class="price">PKR 800 / consult</span><a href="#profile-2" class="btn">View Profile</a></div>
+    </li>
+
+    <li class="card edu">
+      <img src="images/sarah.avif" alt="Sarah Tutoring" class="avatar">
+      <h3>Sarah Tutoring</h3><span class="badge">✓ Verified</span><br><small>Math Tutor • Education</small>
+      <div class="stars">★★★★★ 4.7 (210 reviews)</div>
+      <div class="area">📍 North Nazimabad</div>
+      <div class="price-row"><span class="price">PKR 600 / hr</span><a href="#profile-3" class="btn">View Profile</a></div>
+    </li>
+
+    <li class="card home">
+      <img src="images/ahmed.jpg" alt="Ahmed Raza" class="avatar">
+      <h3>Ahmed Raza</h3><span class="badge">✓ Verified</span><br><small>Electrician • Home Services</small>
+      <div class="stars">★★★★★ 4.9 (124 reviews)</div>
+      <div class="area">📍 Gulshan-e-Iqbal</div>
+      <div class="price-row"><span class="price">PKR 800 - 2,500</span><a href="#profile-4" class="btn">View Profile</a></div>
+    </li>
+
+    <li class="card health">
+      <img src="images/sara.avif" alt="Dr. Sara Khan" class="avatar">
+      <h3>Dr. Sara Khan</h3><span class="badge">✓ Verified</span><br><small>General Physician • Health</small>
+      <div class="stars">★★★★★ 4.9 (156 reviews)</div>
+      <div class="area">📍 Clifton</div>
+      <div class="price-row"><span class="price">PKR 1,500 - 3,000</span><a href="#profile-5" class="btn">View Profile</a></div>
+    </li>
+
+    <li class="card edu">
+      <img src="images/fatima.jpg" alt="Fatima Noor" class="avatar">
+      <h3>Fatima Noor</h3><span class="badge">✓ Verified</span><br><small>Home Tutor • Education</small>
+      <div class="stars">★★★★★ 4.8 (89 reviews)</div>
+      <div class="area">📍 North Nazimabad</div>
+      <div class="price-row"><span class="price">PKR 5,000 / month</span><a href="#profile-6" class="btn">View Profile</a></div>
+    </li>
+  </ul>
+</section>
+
+<!-- MY BOOKINGS -->
+
+<section class="section" id="bookings">
+  <h2>My Bookings</h2><p>Example bookings - HTML + CSS demo version</p>
+  <ul class="booking-list">
+    <li class="booking-card"><div><b>Ayesha Khan - Plumber</b><br><small>Ayesha Khan • 0300-1234567 • Gulshan-e-Iqbal • 07 Dec 2026 • 11:00 - 01:00 PM</small></div><span class="chip Confirmed">Confirmed</span></li>
+    <li class="booking-card"><div><b>Dr. Bilal Ahmed - General Physician</b><br><small>Ali Raza • 0321-7654321 • Clifton • 08 Dec 2026 • 02:00 - 04:00 PM</small></div><span class="chip Pending">Pending</span></li>
+    <li class="booking-card"><div><b>Sarah Tutoring - Math Tutor</b><br><small>Fatima • 0333-1112223 • North Nazimabad • 05 Dec 2026 • 04:00 - 06:00 PM</small></div><span class="chip Completed">Completed</span></li>
+  </ul>
+</section>
+
+<footer>© 2024 SahulatPak • Privacy • Terms • Help & Support</footer>
+
+<!-- MODAL 1 -->
+<div class="modal" id="profile-1">
+  <div class="modal-box">
+    <div class="modal-head"><h2>Ayesha Khan</h2><a href="index.html" class="close">✕</a></div>
+    <p class="m-service">Plumber • Home Services</p>
+    <p class="m-detail"><b>Experience:</b> 6 years<br><b>Price:</b> PKR 1,200 / hr<br><b>Areas:</b> Gulshan-e-Iqbal, PECHS<br><b>Rating:</b> ★ 4.8 (124 reviews)<br><b>Status:</b> ✓ Verified Provider</p>
+    <hr><h3>Book Now</h3>
+    <form action="bookings.html">
+      <label>Full Name *</label><input type="text" placeholder="e.g. Ayesha Khan" required minlength="3">
+      <label>Phone *</label><input type="tel" placeholder="0300-1234567" required pattern="03[0-9]{2}-?[0-9]{7}" title="0300-1234567 format me likhen">
+      <label>Area *</label><select required><option value="">Select Area</option><option>Gulshan-e-Iqbal</option><option>North Nazimabad</option><option>Clifton</option><option>Malir</option><option>PECHS</option><option>Lyari</option></select>
+      <label>Date *</label><input type="date" required>
+      <label>Time Slot *</label><select required><option value="">Select Slot</option><option>09:00 - 11:00 AM</option><option>11:00 - 01:00 PM</option><option>02:00 - 04:00 PM</option><option>04:00 - 06:00 PM</option></select>
+      <label>Notes</label><textarea rows="2" placeholder="Any details..."></textarea>
+      <button type="submit" class="btn full">Confirm Booking →</button>
+      <!-- <p class="note">HTML5 validation hai - galat phone ya khali field pe browser khud error dikhayega.</p> -->
+    </form>
+  </div>
+</div>
+
+<!-- MODAL 2 -->
+
+<div class="modal" id="profile-2">
+  <div class="modal-box">
+    <div class="modal-head"><h2>Dr. Bilal Ahmed</h2><a href="index.html" class="close">✕</a></div>
+    <p class="m-service">General Physician • Health</p>
+    <p class="m-detail"><b>Experience:</b> 10 years<br><b>Price:</b> PKR 800 / consult<br><b>Areas:</b> Clifton, PECHS<br><b>Rating:</b> ★ 4.9 (320 reviews)</p>
+    <hr><h3>Book Now</h3>
+    <form action="bookings.html"><label>Full Name *</label><input required minlength="3" placeholder="Your Name"><label>Phone *</label><input type="tel" required pattern="03[0-9]{2}-?[0-9]{7}" placeholder="0300-1234567"><label>Date *</label><input type="date" required><button type="submit" class="btn full">Confirm Booking →</button></form>
+  </div>
+</div>
+
+
+
+</body>
+</html>
